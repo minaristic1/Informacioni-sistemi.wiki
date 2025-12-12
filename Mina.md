@@ -1,0 +1,1 @@
+04-12. decembar: Opisala dva slucaja upotrebe u okviru "Upravljanje terminima i zakazivanje pregleda" (sl1.tex, slucajupotrebe1.pdf). Napravila i dijagram slučaja upotrebe (dijagramSlu.png).
