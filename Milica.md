@@ -2,4 +2,4 @@
 
 **15-23. decembar**: Dopunjeni slučajevi upotrebe i kreirani dijagrami aktivnosti u okviru "Evidencija pregleda i tretmana životinja".
 
-**24. decambar - 2. januar**: Kreiran dijagram klasa podataka, dopunjen dijagram nivoa 0.
+**24. decambar - 2. januar**: Kreiran dijagram klasa podataka, dopunjen DFD.
