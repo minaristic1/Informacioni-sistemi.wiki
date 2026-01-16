@@ -4,4 +4,6 @@
 
 24. decembar - 02.januar: Osmisljen model baze podataka. 
 
-03-09. januar 2026: Osmisljena arhitektura sistema.
+03-09. januar: Osmisljena arhitektura sistema.
+
+10-19. januar: Uradjene slike UI - narucivanje, evidencija potrosnje. 
