@@ -6,4 +6,4 @@
 
 03-09. januar: Osmisljena arhitektura sistema.
 
-10-19. januar: Uradjene slike UI - narucivanje, evidencija potrosnje. 
+10-19. januar: Uradjene slike UI - narucivanje, evidencija potrosnje, prijem robe. 
