@@ -3,3 +3,7 @@
 **15-23. decembar**: Dopunjeni slučajevi upotrebe i kreirani dijagrami aktivnosti u okviru "Evidencija pregleda i tretmana životinja".
 
 **24. decambar - 2. januar**: Kreiran dijagram klasa podataka, dopunjen DFD.
+
+**03-09. januar**: Osmisljena arhitektura sistema.
+
+**10.-18. januar**: Kreiran predlog UI-ja za slucaj upotrebe "Evidencija pregleda i tretmana životinja"
