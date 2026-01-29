@@ -6,4 +6,6 @@
 
 03-09. januar 2026: Odabrana arhitektura sistema i napravljen dijagram arhitekture i dijagram komponenti.
 
-10-19. januar 2026: Urađene slike za UI: online zakazivanje, upravljanje terminima i zakazivanje ili brisanje i izmena termina.
+10-18. januar 2026: Urađene slike za UI: online zakazivanje, upravljanje terminima i zakazivanje ili brisanje i izmena termina.
+
+18-31. januar 2026: Prepravljen stil i način kreiranja UI za online zakazivanje termina i upravljanje terminima i zakazivanje ili brisanje i izmena termina. Napravlje dijagram slučaja upotrebe za ceo sistem. Prepravljeni dijagrami sekvence i bpmn u sklopu slucaja upotrebe 1. Prepravljen dijagram komponenti u arhitekturi sistema. Malo izmenjeni koraci u slučajevima upotrebe u okviru slučaja upotrebe "Upravljanje terminima i zakazivanje pregleda".
