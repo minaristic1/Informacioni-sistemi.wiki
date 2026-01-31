@@ -6,6 +6,6 @@
 
 **03-09. januar**: Osmisljena arhitektura sistema.
 
-**10.-18. januar**: Kreiran predlog UI-ja i prototipa za slucajeve upotrebe "Evidencija pregleda i tretmana životinja".
+**10.-18. januar**: Kreiran predlog UI-ja i prototip za slucajeve upotrebe "Evidencija pregleda i tretmana životinja".
 
-**18.-31. januar**: Izmenjen dijagram klasa.
+**18.-31. januar**: Izmenjen model baze.
