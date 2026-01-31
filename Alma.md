@@ -7,3 +7,5 @@
 03-09. januar: Osmisljena arhitektura sistema.
 
 10-19. januar: Uradjene slike UI - narucivanje, evidencija potrosnje, prijem robe. 
+
+20-31. januar: Izmenjen UI, okacene nove slike i html fajlovi - Evidencija_potrosnje, Narudzbine, Nova_narudzbina, Prijem.
